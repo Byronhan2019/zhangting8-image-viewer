@@ -16,8 +16,8 @@
 
 | 版本 | 说明 | 大小 | SHA-256 |
 | --- | --- | ---: | --- |
-| [安装版（推荐）](../../releases/latest) | 双击安装；按当前用户安装，不需要管理员权限 | 5,185,000 字节 | `b97987a3a9253ef5448782eac14e64549467727d19da86306e81f83f9ba277dd` |
-| [便携版](../../releases/latest) | 解压后运行 `涨停吧看图.exe`，无需安装 | 11,803,502 字节 | `db259a291e85249d6ebd00702d5430ff3513aa495b377f7090e4b9f53188c8f8` |
+| [安装版（推荐）](https://github.com/Byronhan2019/zhangting8-image-viewer/releases/download/v2.1.0/ZhangTingBaKanTu_Setup_2.1.0.exe) | 双击安装；按当前用户安装，不需要管理员权限 | 5,185,000 字节 | `b97987a3a9253ef5448782eac14e64549467727d19da86306e81f83f9ba277dd` |
+| [便携版](https://github.com/Byronhan2019/zhangting8-image-viewer/releases/download/v2.1.0/ZhangTingBaKanTu_Portable_2.1.0.zip) | 解压后运行 `涨停吧看图.exe`，无需安装 | 11,803,502 字节 | `db259a291e85249d6ebd00702d5430ff3513aa495b377f7090e4b9f53188c8f8` |
 
 > GitHub Releases 里的资产文件名为了兼容使用英文；内容与官网直链下载文件逐字节一致。
 > 官网也提供同源直连下载与 SHA-256 校验值：<https://zhangting8.com/image-viewer#download>
