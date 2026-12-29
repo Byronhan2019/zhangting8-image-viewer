@@ -1,0 +1,22 @@
+涨停吧看图 LumiView — 第三方组件说明
+========================================
+
+涨停吧看图由本项目代码构建，并使用以下开源组件：
+
+1. SkiaSharp 2.88.9（仅用于 WebP 等图片的解码回退）
+   Copyright © Microsoft Corporation. MIT License.
+   https://github.com/mono/SkiaSharp
+
+2. System.Memory 4.5.5 / System.Buffers 4.5.1 / System.Numerics.Vectors 4.5.0 /
+   System.Runtime.CompilerServices.Unsafe 4.5.3
+   Copyright © .NET Foundation and Contributors. MIT License.
+   https://github.com/dotnet/runtime
+
+本程序使用 Windows 自带的 .NET Framework 4.8 与 WPF/WIC 解码其余图片格式。
+这些组件的完整许可与第三方声明位于：
+  tools/packages/skiasharp.2.88.9/LICENSE.txt
+  tools/packages/skiasharp.2.88.9/THIRD-PARTY-NOTICES.txt
+以及各 System.* NuGet 包目录中的 LICENSE 文件。
+
+示例图片仅用于本地测试（tests/gallery 目录），不属于程序本体。
+其中部分测试照片来自 Windows 自带壁纸，版权归其各自权利人所有。
